@@ -56,9 +56,7 @@ pip install ultralytics
 This pulls the labeled dataset (train/valid/test splits + `data.yaml`) from Roboflow and unpacks it into the project folder:
 
 ```bash
-curl -L "https://app.roboflow.com/ds/d9syoovWsf?key=AjPWkxBr19" > roboflow.zip
-unzip roboflow.zip
-rm roboflow.zip
+curl -L "https://app.roboflow.com/ds/d9syoovWsf?key=AjPWkxBr19" > roboflow.zip; unzip roboflow.zip; rm roboflow.zip
 ```
 
 > Run this from inside the `yolo26/` project directory so the extracted `train/`, `valid/`, `test/`, and `data.yaml` land in the right place.
